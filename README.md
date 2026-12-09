@@ -16,3 +16,10 @@ GeoAssist is a full-stack geospatial application scaffold using Express, MongoDB
 5. Open the Vite URL shown in the frontend terminal. The API health check is at `http://localhost:5000/api/health`.
 
 The backend stores geospatial locations as GeoJSON Points with a MongoDB `2dsphere` index.
+The shared root `.env` file is loaded by the backend and Vite frontend.
+
+## Development
+
+- Run backend tests with `npm test` from the `backend/` directory.
+- Use two spaces, single quotes, and semicolons in JavaScript.
+- Use PascalCase for React components and Mongoose models; use camelCase for functions and variables.
