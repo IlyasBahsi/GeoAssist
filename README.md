@@ -1,1 +1,18 @@
 # GeoAssist
+
+GeoAssist is a full-stack geospatial application scaffold using Express, MongoDB, React, Vite, Tailwind CSS, and Leaflet.
+
+## Requirements
+
+- Node.js 20.19 or newer
+- Docker Compose (or a local MongoDB instance)
+
+## Getting started
+
+1. Copy `.env.example` to `.env` and adjust values if needed.
+2. Start MongoDB with `docker compose up -d`.
+3. In `backend/`, run `npm install` and `npm run dev`.
+4. In a separate terminal, in `frontend/`, run `npm install` and `npm run dev`.
+5. Open the Vite URL shown in the frontend terminal. The API health check is at `http://localhost:5000/api/health`.
+
+The backend stores geospatial locations as GeoJSON Points with a MongoDB `2dsphere` index.
