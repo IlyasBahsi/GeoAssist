@@ -1,6 +1,10 @@
 const { promisify } = require('node:util');
 const { randomBytes, scrypt: scryptCallback, timingSafeEqual } = require('node:crypto');
 const mongoose = require('mongoose');
+<<<<<<< HEAD
+=======
+const roles = require('../constants/roles');
+>>>>>>> feat/GA-18
 
 const scrypt = promisify(scryptCallback);
 
@@ -45,7 +49,11 @@ const userSchema = new mongoose.Schema(
     },
     role: {
       type: String,
+<<<<<<< HEAD
       enum: ['user', 'technician', 'admin'],
+=======
+      enum: roles,
+>>>>>>> feat/GA-18
       default: 'user',
       required: true
     },
