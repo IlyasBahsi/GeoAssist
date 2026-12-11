@@ -17,6 +17,7 @@ GeoAssist is a full-stack geospatial application scaffold using Express, MongoDB
 
 The backend stores geospatial locations as GeoJSON Points with a MongoDB `2dsphere` index.
 The User model normalizes email addresses, stores passwords as scrypt hashes, supports user, technician, and admin roles, and represents technician availability and location with `isAvailable` and an optional GeoJSON Point.
+Authentication is available through `POST /api/auth/register` and `POST /api/auth/login`. Set `JWT_SECRET` in the shared root `.env` file to a random secret of at least 32 characters. Bearer tokens expire after one hour by default; `JWT_EXPIRES_IN` can override the duration.
 The shared root `.env` file is loaded by the backend and Vite frontend.
 
 ## Development
